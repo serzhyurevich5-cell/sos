@@ -1,0 +1,30 @@
+<svg width="100%" height="100%" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Основной корпус (Прямоугольник) -->
+                <!-- Добавлена белая заливка для лучшей видимости -->
+                <rect x="20" y="25" width="60" height="45" rx="10" stroke="#143654" stroke-width="5" fill="#ffffff"/>
+                
+                <!-- Верхние соединения -->
+                <path d="M35 25 V12 M50 25 V12 M65 25 V12" stroke="#143654" stroke-width="5" stroke-linecap="round"/>
+                
+                <!-- Нижние соединения / Ножки -->
+                <path d="M35 70 V83 M50 70 V91 M65 70 V83" stroke="#143654" stroke-width="5" stroke-linecap="round"/>
+                
+                <!-- Основания/Стопы -->
+                <circle cx="35" cy="88" r="3.5" fill="#143654" />
+                <circle cx="65" cy="88" r="3.5" fill="#143654" />
+                
+                <!-- Внутренние детали (Клавиши/Слоты) -->
+                <g stroke="#143654" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                    
+                    <!-- Деталь 1: ОТРАЖЕНА (теперь открытая сторона справа, от 32 до 38) -->
+                    <path d="M32 38 H 38 V 56 H 32" /> 
+                    <!-- Внутренняя линия также отражена (теперь от 34 до 38) -->
+                    <path d="M34 47 H 38" />
+                    
+                    <!-- Деталь 2 -->
+                    <path d="M53 38 H 47 V 56 H 53" />
+                    
+                    <!-- Деталь 3 -->
+                    <path d="M68 38 H 62 V 56 H 68" />
+                </g>
+            </svg>

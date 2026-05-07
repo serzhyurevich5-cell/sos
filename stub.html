@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Раздел в разработке</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header-wrap">
+            <div class="logo-block">
+                <a href="index.html" class="logo">
+                    <img src="ess-logo.png" alt="ЭСС">
+                </a>
+                <div class="sk-part">
+					<h2><a href="index.html">НПП «ЭСС»</a></h2>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">На главную</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="container" style="text-align: center; padding: 150px 0;">
+        <h1 id="prod-title" style="font-size: 42px; margin-bottom: 10px;">Информация</h1>
+        <p style="font-size: 18px; color: #666;">Данный раздел или документ находится в стадии подготовки.</p>
+        <p>Пожалуйста, свяжитесь с нами для получения материалов.</p>
+        <br>
+        <a href="index.html" class="btn">На главную</a>
+    </div>
+
+    <script>
+        // Скрипт подставляет название продукта или документа из ссылки
+        const params = new URLSearchParams(window.location.search);
+        const name = params.get('name');
+        const doc = params.get('doc');
+
+        if (name) {
+            document.getElementById('prod-title').innerText = name;
+        } else if (doc) {
+            document.getElementById('prod-title').innerText = 'Документ в разработке';
+        }
+    </script>
+</body>
+
+</html>
